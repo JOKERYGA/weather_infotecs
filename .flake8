@@ -1,0 +1,23 @@
+[flake8]
+max-line-length = 100
+
+exclude =
+    .venv,
+    __pycache__,
+    .git,
+    .pytest_cache,
+    tests
+
+# flake8-commas (глючит на Python 3.12) — отключаем коды
+# WPS/Q000/D/S/DAR — отключаем слишком строгие плагины (wemake/quotes/docstrings/bandit/darglint)
+# B008 — ложноположительное для FastAPI Query/Body/... в аргументах
+extend-ignore =
+    C812,C813,C814,C815,C816,
+    WPS,
+    Q000,
+    D,
+    S,
+    DAR,
+    B008
+
+select = E,W,F,B

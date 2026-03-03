@@ -1,0 +1,2 @@
+class CityNotTracked(RuntimeError):
+    pass
